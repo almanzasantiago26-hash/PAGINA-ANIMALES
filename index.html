@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VeterinArt - Clínica Veterinaria</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-- HEADER y NAVEGACIÓN -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-icon">🐾</span>
+                <span class="logo-text">VeterinArt</span>
+            </div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#animales">Animales</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- SECCIÓN HERO -->
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <h1>Bienvenido a VeterinArt</h1>
+            <p>Tu lugar de confianza para el cuidado de tus mascotas</p>
+            <button class="btn btn-primary" onclick="scrollToSection('#contacto')">Agendar Cita</button>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DE SERVICIOS -->
+    <section class="servicios" id="servicios">
+        <div class="container">
+            <h2>Nuestros Servicios</h2>
+            <div class="servicios-grid">
+                <div class="servicio-card">
+                    <div class="servicio-icon">🏥</div>
+                    <h3>Consulta General</h3>
+                    <p>Diagnóstico y tratamiento de enfermedades comunes en mascotas</p>
+                </div>
+                <div class="servicio-card">
+                    <div class="servicio-icon">🦷</div>
+                    <h3>Limpieza Dental</h3>
+                    <p>Cuidado profesional de la salud bucal de tu mascota</p>
+                </div>
+                <div class="servicio-card">
+                    <div class="servicio-icon">💉</div>
+                    <h3>Vacunación</h3>
+                    <p>Esquemas de vacunación completos y actualizados</p>
+                </div>
+                <div class="servicio-card">
+                    <div class="servicio-icon">✂️</div>
+                    <h3>Peluquería</h3>
+                    <p>Baño, corte y acondicionamiento para tu mascota</p>
+                </div>
+                <div class="servicio-card">
+                    <div class="servicio-icon">🏥</div>
+                    <h3>Cirugía</h3>
+                    <p>Procedimientos quirúrgicos con equipamiento de punta</p>
+                </div>
+                <div class="servicio-card">
+                    <div class="servicio-icon">🔍</div>
+                    <h3>Análisis Clínicos</h3>
+                    <p>Estudios de laboratorio especializados para mascotas</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALERÍA DE ANIMALES -->
+    <section class="galeria" id="animales">
+        <div class="container">
+            <h2>Animales que Atendemos</h2>
+            <div class="galeria-grid">
+                <div class="galeria-item">
+                    <img src="https://loremflickr.com/400/300/dog" alt="Perro">
+                    <h3>Perros</h3>
+                    <p>Cuidado integral para tu mejor amigo</p>
+                </div>
+                <div class="galeria-item">
+                    <img src="https://loremflickr.com/400/300/cat" alt="Gato">
+                    <h3>Gatos</h3>
+                    <p>Atención especializada felina</p>
+                </div>
+                <div class="galeria-item">
+                    <img src="./img/conejo.jpg" alt="Conejo">
+                    <h3>Conejos</h3>
+                    <p>Cuidados para pequeños roedores</p>
+                </div>
+                <div class="galeria-item">
+                    <img src="https://images.pexels.com/photos/349758/hummingbird-bird-birds-349758.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop" alt="Pajaro">
+                    <h3>Aves</h3>
+                    <p>Salud de pájaros y especies exóticas</p>
+                </div>
+                <div class="galeria-item">
+                    <img src="./img/images.jpg" alt="Pez">
+                    <h3>Peces</h3>
+                    <p>Consultas en acuarismo y peces ornamentales</p>
+                </div>
+                <div class="galeria-item">
+                    <img src="./img/Iguana.jpg" alt="Reptil">
+                    <h3>Reptiles</h3>
+                    <p>Especialización en cuidado de reptiles</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FORMULARIO DE CONTACTO -->
+    <section class="contacto" id="contacto">
+        <div class="container">
+            <h2>Agendar una Cita</h2>
+            <div class="contacto-wrapper">
+                <form class="formulario" id="formulario-cita">
+                    <div class="form-group">
+                        <label for="nombre">Nombre del Dueño:</label>
+                        <input type="text" id="nombre" name="nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="mascota">Nombre de la Mascota:</label>
+                        <input type="text" id="mascota" name="mascota" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="animal">Tipo de Animal:</label>
+                        <select id="animal" name="animal" required>
+                            <option value="">Selecciona un animal</option>
+                            <option value="perro">Perro</option>
+                            <option value="gato">Gato</option>
+                            <option value="conejo">Conejo</option>
+                            <option value="pajaro">Pájaro</option>
+                            <option value="pez">Pez</option>
+                            <option value="reptil">Reptil</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="telefono">Teléfono:</label>
+                        <input type="tel" id="telefono" name="telefono" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="fecha">Fecha Deseada:</label>
+                        <input type="date" id="fecha" name="fecha" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="hora">Hora Deseada:</label>
+                        <input type="time" id="hora" name="hora" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="servicio">Servicio Requerido:</label>
+                        <select id="servicio" name="servicio" required>
+                            <option value="">Selecciona un servicio</option>
+                            <option value="consulta">Consulta General</option>
+                            <option value="dental">Limpieza Dental</option>
+                            <option value="vacuna">Vacunación</option>
+                            <option value="peluqueria">Peluquería</option>
+                            <option value="cirugia">Cirugía</option>
+                            <option value="analisis">Análisis Clínicos</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="mensaje">Mensaje (opcional):</label>
+                        <textarea id="mensaje" name="mensaje" rows="4"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Agendar Cita</button>
+                </form>
+
+                <div class="info-contacto">
+                    <div class="info-item">
+                        <span class="info-icon">📍</span>
+                        <div>
+                            <h4>Dirección</h4>
+                            <p>Centro comercial estacion, Ciudad Ibague tolima</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon">📞</span>
+                        <div>
+                            <h4>Teléfono</h4>
+                            <p>+57 3134567888</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon">⏰</span>
+                        <div>
+                            <h4>Horarios</h4>
+                            <p>Lunes - Viernes: 9:00 - 19:00<br>Sábado: 10:00 - 14:00</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon">📧</span>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@veterinart.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 VeterinArt - Clínica Veterinaria. Todos los derechos reservados.</p>
+            <div class="redes-sociales">
+                <a href="#" class="social-link">Facebook</a>
+                <a href="#" class="social-link">Instagram</a>
+                <a href="#" class="social-link">WhatsApp</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
